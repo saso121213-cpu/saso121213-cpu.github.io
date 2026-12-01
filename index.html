@@ -3,7 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>صالحة إبراهيم | محاسبة مالية</title>
+<title>صالحه إبراهيم | محاسبة مالية</title>
+<meta name="description" content="صالحه إبراهيم جوبحي — محاسبة مالية في القطاع غير الربحي: القوائم المالية، الزكاة وضريبة القيمة المضافة، الاستدامة المالية. عضو منتسب SOCPA وخريجة برنامج مهارات القطاع غير الربحي من مسك المهارات.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="صالحه جوبحي | محاسبة مالية · Financial Accountant">
+<meta property="og:description" content="الخبرات والجهات والدورات ونماذج من أعمالي المحاسبية في القطاع غير الربحي">
+<meta property="og:url" content="https://saso121213-cpu.github.io/">
+<meta property="og:image" content="https://saso121213-cpu.github.io/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Amiri:wght@700&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
@@ -113,7 +121,7 @@ a{color:inherit}
 .st.on:before{content:"● ";color:var(--olive)}
 
 /* ===== journey ===== */
-.jr{display:grid;grid-template-columns:repeat(8,1fr);position:relative}
+.jr{display:grid;grid-template-columns:repeat(9,1fr);position:relative}
 .jr:before{content:"";position:absolute;top:27px;inset-inline:6%;height:2px;background:repeating-linear-gradient(-90deg,var(--brown2) 0 8px,transparent 8px 14px)}
 .js{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 6px;animation:fade .5s both}
 .js .o{width:54px;height:54px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;border:4px solid var(--card);box-shadow:0 0 0 1px var(--line);z-index:1;transition:transform .2s}
@@ -442,13 +450,13 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 30px}
 </head>
 <body>
 <header class="hdr"><div class="hdr-in">
-  <div class="logo" data-go="home"><span class="m"><i class="melogo">S<b>J</b></i></span><div><b>صالحة جوبحي</b><span class="en">Financial Accountant</span></div></div>
+  <div class="logo" data-go="home"><span class="m"><i class="melogo">S<b>J</b></i></span><div><b>صالحه جوبحي</b><span class="en">Financial Accountant</span></div></div>
   <nav class="tabs" id="tabs"></nav>
   <label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" placeholder="بحث..."></label>
 </div></header>
 
 <main class="wrap" id="content"></main>
-<footer>اللوحة المهنية لـ صالحة جوبحي · جازان</footer>
+<footer>اللوحة المهنية لـ صالحه جوبحي · جازان</footer>
 <div class="tip" id="tip"></div>
 <div class="modal" id="modal"><div class="box"><div class="mh"><button class="x nav" id="mprev" title="السابق">›</button><b id="mt"></b><span id="mpdf"></span><button class="x nav" id="mnext" title="التالي">‹</button><button class="x" id="mx">×</button></div><img id="mi" alt=""><div id="mcount" class="mcount"></div></div></div>
 <div class="modal" id="cform"><div class="box form">
@@ -471,10 +479,11 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 30px}
 /* ======================= البيانات ======================= */
 const NOW_YEAR = new Date().getFullYear();
 const ME = {
-  name:'صالحة إبراهيم عمر جوبحي', title:'محاسبة مالية', city:'جازان',
+  name:'صالحه إبراهيم عمر جوبحي', title:'محاسبة مالية', city:'جازان',
   phone:'0532599196', email:'saso_121213@icloud.com',
   edu:'بكالوريوس إدارة أعمال (محاسبة) — جامعة جازان، كلية إدارة الأعمال (2013 – 2016)',
   member:'عضو منتسب في الهيئة السعودية للمراجعين والمحاسبين (SOCPA) منذ 2022',
+  misk:'أحد خريجي برنامج مهارات القطاع غير الربحي – مسار الإسناد الحكومي والاستدامة المالية المقدَّم من مسك المهارات | Misk Skills',
   summary:'محاسبة مالية بخبرة في إعداد القوائم المالية والتقارير المالية، وإعداد الإقرارات الضريبية والزكوية، والتسويات البنكية، مع خبرة في القطاع غير الربحي. أسعى للمساهمة في تعزيز كفاءة الأداء المالي والرقابة المالية ودعم تحقيق أهداف المنظمة.',
   langs:[['العربية','اللغة الأم'],['الإنجليزية','مستوى متوسط']]
 };
@@ -490,7 +499,8 @@ const ORGS = [
 /* الشهادات محفوظة في مساحة خاصة (db: certs) وتظهر لصاحبة الحساب فقط */
 const CERTS = {};
 const COURSES = [
-  {t:'دبلوم المحاسب المحترف في القطاع غير الربحي', cat:'محاسبة ومالية', by:'الجمعية السعودية للحوكمة — جامعة الملك خالد', d:'2024-02', h:64, cert:'dip'},
+  {t:'برنامج مهارات القطاع غير الربحي — مسار الإسناد الحكومي والاستدامة المالية (الدفعة التاسعة)', cat:'محاسبة ومالية', by:'مسك المهارات | Misk Skills — بالشراكة مع جسور التنمية', d:'2026-11'},
+  {t:'دبلوم المحاسب المحترف في القطاع غير الربحي (14 فبراير – 7 مارس 2024)', cat:'محاسبة ومالية', by:'الجمعية السعودية للحوكمة — جامعة الملك خالد، بالشراكة مع جسور التنمية · تقديم د. أنور الحميدي', d:'2024-03', h:64, cert:'dip'},
   {t:'مبادئ وأساسيات المحاسبة المالية (الإطار العام للمحاسبة)', cat:'محاسبة ومالية', by:'صندوق تنمية الموارد البشرية — دروب', d:'2020-09', h:7, cert:'pri'},
   {t:'التخطيط والادخار المالي', cat:'محاسبة ومالية', by:'غرفة جازان', d:'2018-03'},
   {t:'مكافحة غسل الأموال وتمويل الإرهاب', cat:'امتثال ورقابة', by:null, d:null},
@@ -533,6 +543,10 @@ const WORKS = [
    stats:[['13','فاتورة مدرجة'],['15%','نسبة الضريبة'],['5+','مشاريع مرتبطة'],['1','نموذج رسمي']],
    parts:['بيانات المورد والرقم الضريبي','المبلغ قبل وبعد الضريبة','وصف السلع والخدمات','ربط البنود بالمشاريع (تمتين، جسد، جسور، باذل)']}
 ];
+WORKS.unshift({id:'gradproj', org:'motawiroon', sub:'مشروع التخرج · برنامج مسك', t:'خارطة الإسناد الحكومي والاستدامة المالية', y:'2026',
+   d:'مشروع تخرجي في برنامج مهارات القطاع غير الربحي من مسك المهارات: نموذج تطبيقي على بيانات جمعية فعلية يبدأ بخط أساس من دفتر اليومية وكشوف البنك، ويطبّق مؤشرات الاستدامة المالية، ويحلل التوازن بين الإسناد الحكومي والدخل الذاتي، وينتهي بنموذج استدامة لثلاث سنوات مع توصيات للإدارة.',
+   stats:[['5','مؤشرات استدامة'],['3','سنوات في النموذج'],['2026','سنة خط الأساس'],['1','خطة للإدارة']],
+   parts:['خط الأساس من دفتر اليومية','مطابقة كشوف البنك','مؤشرات الاستدامة المالية الخمسة','تحليل مصادر الدخل وتركّزها','الإسناد الحكومي والدخل الذاتي','نموذج استدامة 2027–2029','الملخص التنفيذي وتوصيات الإدارة']});
 const REPORTS = [];
 const JOURNEY = [
   {y:'2013', t:'بداية بكالوريوس المحاسبة', d:'جامعة جازان — كلية إدارة الأعمال', i:'grad', c:'#9d7a90'},
@@ -542,6 +556,7 @@ const JOURNEY = [
   {y:'2022', t:'الانطلاق المهني', d:'محاسبة مالية لأربع جهات، والانتساب لـ SOCPA', i:'org', c:'#809684'},
   {y:'2024', t:'دبلوم المحاسب المحترف', d:'64 ساعة مع الجمعية السعودية للحوكمة، وذروة 5 جهات متزامنة', i:'users', c:'#6b5a66'},
   {y:'2025', t:'جمعية عطاء + لوحة الاستدامة', d:'جهة جديدة، وتحليل مالي لست سنوات لجمعية مطورون', i:'chart', c:'#9fb2a3'},
+  {y:'2026', t:'خريجة برنامج مسك', d:'مهارات القطاع غير الربحي — مسار الإسناد الحكومي والاستدامة المالية', i:'grad', c:'#b8955a'},
   {y:'الآن', t:'محاسبة مالية لـ3 جهات', d:'مطورون، الدعوة والتوعية، عطاء', i:'check', c:'#54234f'}
 ];
 
@@ -589,7 +604,7 @@ const kpi=(c,icon,v,t,go)=>`<div class="kpi" style="--c:${c}" data-go="${go}"><s
 
 /* ======================= المكونات ======================= */
 function tree(){return `<div class="tree">
-  <div class="root"><span class="av"><i class="melogo">S<b>J</b></i></span><div><b>الحساب الرئيسي</b><small>صالحة جوبحي · محاسبة مالية</small></div></div>
+  <div class="root"><span class="av"><i class="melogo">S<b>J</b></i></span><div><b>الحساب الرئيسي</b><small>صالحه جوبحي · محاسبة مالية</small></div></div>
   <div class="stem"></div>
   <div class="branches">${ORGS.map(o=>`<div class="br" data-go="org-${o.id}" data-oid="${o.id}" data-tip="<b>${o.name}</b>${period(o)} · ${yrsTxt(o)}">${logo(o)}<b>${o.short}</b><small>${period(o)}</small><span class="st ${o.to?'off':'on'}">${o.to?'منتهية':'نشطة'}</span></div>`).join('')}</div>
 </div>`}
@@ -632,7 +647,7 @@ function vHome(){return `
     <div class="side-panel">
       <div class="clk"><div><span>اليوم</span><b id="dG"></b><span id="dH"></span></div><div style="text-align:left"><span>الوقت الآن</span><div class="t" id="dT"></div></div></div>
       <div class="mini"><div><b>${NOW_YEAR-startYear}+</b><span>سنوات خبرة</span></div><div><b>${ORGS.length}</b><span>جهات</span></div><div><b>${COURSES.length}</b><span>دورة</span></div></div>
-      <div class="btns"><button class="btn s" data-go="works">نماذج أعمالي</button><button class="btn g" data-go="contact">تواصل معي</button></div>
+      <div class="btns"><button class="btn s" data-go="works">نماذج أعمالي</button><button class="btn g" data-go="contact">تواصل معي</button><a class="btn g" href="cv.pdf" target="_blank" rel="noopener" style="text-decoration:none">⬇ السيرة الذاتية</a></div>
     </div>
   </section>
 
@@ -735,9 +750,11 @@ function vContact(){return `
     <div class="card">${head('mail','معلومات التواصل')}
       <div class="ct"><span class="ci">${ic('phone')}</span><div class="tx"><small>الجوال</small>${ME.phone}</div><button class="copy" data-copy="${ME.phone}">نسخ</button></div>
       <div class="ct"><span class="ci">${ic('mail')}</span><div class="tx"><small>البريد الإلكتروني</small><a href="mailto:${ME.email}">${ME.email}</a></div><button class="copy" data-copy="${ME.email}">نسخ</button></div>
-      <div class="ct"><span class="ci">${ic('pin')}</span><div class="tx"><small>المدينة</small>${ME.city}</div></div></div>
+      <div class="ct"><span class="ci">${ic('users')}</span><div class="tx"><small>LinkedIn</small><a href="https://www.linkedin.com/in/%D8%B5%D8%A7%D9%84%D8%AD%D9%87-%D8%AC%D9%88%D8%A8%D8%AD%D9%8A-66a34122a/" target="_blank" rel="noopener">صالحه جوبحي</a></div></div>
+      <div class="ct"><span class="ci">${ic('pin')}</span><div class="tx"><small>المدينة</small>${ME.city}</div></div>
+      <a class="btn s" href="cv.pdf" target="_blank" rel="noopener" style="display:block;text-align:center;text-decoration:none;margin-top:6px">⬇ حمّل سيرتي الذاتية (PDF)</a></div>
     <div class="card">${head('users','الملخص المهني')}<p style="color:var(--ink2);line-height:1.95">${ME.summary}</p>
-      <div class="list" style="margin-top:10px"><div class="li"><div class="tx">${ME.edu}</div></div><div class="li"><div class="tx">${ME.member}</div></div></div></div>
+      <div class="list" style="margin-top:10px"><div class="li"><div class="tx">${ME.edu}</div></div><div class="li"><div class="tx">${ME.misk}</div></div><div class="li"><div class="tx">${ME.member}</div></div></div></div>
   </section>`}
 
 /* ======================= التقارير الشهرية ======================= */
@@ -1086,7 +1103,7 @@ function alertMsg(t){ const n=document.createElement('div'); n.className='note e
 
 /* ======================= التوجيه ======================= */
 const TABS=[['home','الرئيسية'],['orgs','الأفرع'],['works','نماذج أعمالي'],['courses','الدورات والشهادات'],['skills','المهارات'],['contact','التواصل']];
-const VIEWS={reports:vReports,home:vHome,orgs:vOrgs,works:vWorks,courses:vCourses,skills:vSkills,contact:vContact};
+const VIEWS={home:vHome,orgs:vOrgs,works:vWorks,courses:vCourses,skills:vSkills,contact:vContact};
 function buildTabs(){const t=RS.can?[...TABS.slice(0,3),['reports','التقارير الشهرية 🔒'],...TABS.slice(3)]:TABS;$('#tabs').innerHTML=t.map(([k,x])=>`<button data-go="${k}">${x}</button>`).join('');const h=(location.hash||'#home').slice(1);document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.go===(h.startsWith('org-')?'orgs':h)));}
 buildTabs();
 function route(keep){
